@@ -1,4 +1,4 @@
-FROM : maven3.5
+FROM maven3.5
 WORKDIR /app
 RUN mvn clean package
 ENV CART_ENDPOINT=cart:8080 \
