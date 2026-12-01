@@ -1,2 +1,5 @@
 FROM node:20
 WORKDIR /app
+ENV MONGO=true \
+    REDIS_URL='redis://<REDIS-IP-ADDRESS>:6379' \
+    MONGO_URL="mongodb://<MONGODB-SERVER-IP-ADDRESS>:27017/users"
